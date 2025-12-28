@@ -2,5 +2,8 @@ var "nome" = "valor"
 var "nome" = "operacao entre numeros ou variaveis"
 print "valor ou variavel"
 if "valor ou variavel" "operacao" "valor ou variavel"
-	{bloco de codigo}
+	bloco de codigo
 endif
+while "valor ou variavel" "operacao" "valor ou variavel"
+    bloco de codigo
+endwhile
